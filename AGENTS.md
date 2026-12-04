@@ -8,7 +8,6 @@ NeoForge mod and local MCP server that generates NBT structures, places each rev
 - Commit only after a working run. A change with no runtime effect needs a build or the tests, and a change to runtime behavior also needs an in-game run.
 - Before any in-game run, ask the owner and wait for a yes. The request says what will run, how long it takes, whether the game window must be in front or the keyboard free, how you will stop it and where the output lands. One yes covers exactly what the request said.
 - Use placeholders such as `<path to jar>` instead of local paths and personal details in commits, issues and comments, because the repo is public.
-- Leave AI attribution out of commits, issues and comments.
 
 ## Read the doc that matches the task
 
