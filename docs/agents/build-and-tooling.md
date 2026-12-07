@@ -3,6 +3,7 @@
 - `uv sync` creates `.venv` on Python 3.15 with the `dev` group, and `uv run pytest -q` runs the unit tests, which need no game.
 - `uv run prek install --allow-missing-config` once in a clone makes each commit run the hooks in `prek.toml` on the staged files, and `uv run prek run --all-files` runs them on every tracked file. The flag is there because the `26.2` and `1.21.1` branches have no `prek.toml`.
 - `./gradlew build` compiles the mod and writes `build/libs/structurelab-<Minecraft version>-<mod version>.jar`.
+- Read a spark profile (`.sparkprofile`, `.sparkheap` or `.sparkhealth`) with the `spark-profiler` MCP server, not with a new decoder script, because the viewer at spark.lucko.me gives no text. The server reads local files with no upload. Its tools are `get_summary`, `get_top_self_time`, `get_call_tree` (with `rootPath`), `search_call_tree` and `get_heap_summary`. Add it to your own client with `claude mcp add --scope project spark-profiler -- npx -y spark-profiler-mcp@0.1.1`. Client profiles (`/sparkc`, the Render thread) are not checked, and `get_heap_summary` gives only the largest retained types.
 
 ## Where a Minecraft version is set
 
