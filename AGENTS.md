@@ -11,7 +11,7 @@ NeoForge mod and local MCP server that generates NBT structures, places each rev
 
 ## Read the doc that matches the task
 
-- [Build and tooling](docs/agents/build-and-tooling.md): before changing the Gradle or Python setup or hooks, before landing a fix on a version branch, or before moving the mod to a new Minecraft version.
+- [Build and tooling](docs/agents/build-and-tooling.md): before changing the Gradle or Python setup or hooks, before landing a fix on a version branch, before moving the mod to a new Minecraft version, or before reading a spark profile.
 
 ## Workflow
 
